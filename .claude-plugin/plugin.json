@@ -1,0 +1,23 @@
+{
+  "name": "nodarama-amp-cable",
+  "displayName": "Nodarama Amp-Cable",
+  "version": "0.1.2",
+  "description": "Your AI works on your own computer: it reads and records code changes with Verbatim and runs your automations with Atelier. Every change is recorded and reversible.",
+  "author": {
+    "name": "Nodarama Determined Systems Ltd",
+    "email": "info@nodarama.com",
+    "url": "https://nodarama.com/"
+  },
+  "homepage": "https://nodarama.com/",
+  "repository": "https://github.com/NodaramaDeterminedSystemsLimited/amp-cable-claude-plugin",
+  "keywords": [
+    "verbatim",
+    "code recorder",
+    "local-first",
+    "mcp",
+    "automation",
+    "nodarama"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}

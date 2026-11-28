@@ -1,0 +1,18 @@
+{
+  "name": "nodarama",
+  "owner": {
+    "name": "Nodarama Determined Systems Ltd",
+    "email": "info@nodarama.com",
+    "url": "https://nodarama.com/"
+  },
+  "metadata": {
+    "description": "Nodarama's plugins for Claude: connect Claude to Verbatim and Atelier on your own computer."
+  },
+  "plugins": [
+    {
+      "name": "nodarama-amp-cable",
+      "source": "./",
+      "description": "Your AI works on your own computer: it reads and records code changes with Verbatim and runs your automations with Atelier. Every change is recorded and reversible."
+    }
+  ]
+}
