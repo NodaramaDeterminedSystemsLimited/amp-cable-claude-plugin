@@ -10,12 +10,12 @@ import { pathToFileURL } from "node:url";
 // ── FIND NODARAMA ─────────────────────────────────────────────────────────────
 
 const ROOTS = [process.env.NODARAMA_HOME, "C:\\Nodarama", path.join(os.homedir(), "Nodarama"), "/Applications/Nodarama"].filter(Boolean);
-const FOLDERS = ["amp-cable", "nodarama-connect"];
+const FOLDERS = [["nv", "ampcable"], ["user", "nodarama-connect"], ["user", "amp-cable"]];
 
 function findServer() {
   if (process.env.AMP_CABLE_SERVER && fs.existsSync(process.env.AMP_CABLE_SERVER)) return process.env.AMP_CABLE_SERVER;
   for (const root of ROOTS) for (const folder of FOLDERS) {
-    const file = path.join(root, "user", folder, "server.mjs");
+    const file = path.join(root, ...folder, "server.mjs");
     if (fs.existsSync(file)) return file;
   }
   return null;
